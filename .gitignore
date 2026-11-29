@@ -13,3 +13,4 @@ wheels/
 
 chroma_langchain_db/
 chroma_langchain_db/*
+chroma_gemini_db/
